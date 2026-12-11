@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "es2023",
+    // Without it the target brings in the DOM types, whose globals, such as
+    // WebSocket, differ from Node's. A browser package adds "dom" itself.
+    "lib": ["es2023"],
+    "module": "nodenext",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "verbatimModuleSyntax": true,
+    "declaration": true,
+    "skipLibCheck": true
+  }
+}

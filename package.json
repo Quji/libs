@@ -1,0 +1,26 @@
+{
+  "name": "quji-libs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
+    "release": "pnpm build && pnpm -r publish --access public"
+  },
+  "devDependencies": {
+    "oxfmt": "^0.82.0",
+    "typescript": "^7.0.2"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^12.4.2",
+      "onFail": "download"
+    }
+  },
+  "engines": {
+    "node": ">=26"
+  }
+}
