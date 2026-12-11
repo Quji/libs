@@ -1,0 +1,25 @@
+{
+  "name": "@quji-libs/codex-client",
+  "version": "0.1.0",
+  "description": "Client for structured answers of a remote Codex app-server",
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12"
+  },
+  "engines": {
+    "node": ">=26"
+  }
+}
